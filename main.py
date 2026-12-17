@@ -4,6 +4,14 @@ from pathlib import Path
 
 TEXT = "[Bug] App rejects my password every time I type it wrong - please fix whichever of us is the problem."
 LIMIT = 200
+# The ticket indicts its own reporter.
+# Password typed wrong, app blamed anyway.
+# "Whichever of us" leaves the verdict open.
+# Every support engineer has read this ticket.
+# The bug is real; it just is not in the code.
+# Subject-line format keeps it instantly readable.
+# The entry file gets exactly this line and a newline.
+# No steps to reproduce: the crime confesses itself.
 
 
 def write_entry() -> str:
